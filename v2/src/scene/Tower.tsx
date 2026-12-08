@@ -469,6 +469,9 @@ function DnaHelix({ reduced, wide }: { reduced: boolean; wide: boolean }) {
   const strandMaterialA = useMemo(() => new THREE.LineBasicMaterial({ color: "#d2a44a", transparent: true, opacity: 0.92 }), []);
   const strandMaterialB = useMemo(() => new THREE.LineBasicMaterial({ color: "#8fb3e0", transparent: true, opacity: 0.9 }), []);
   const rungMaterial = useMemo(() => new THREE.LineBasicMaterial({ color: "#c7d2e3", transparent: true, opacity: 0.62 }), []);
+  // <line> serait lu comme une ligne SVG par TypeScript : on passe par les objets three.
+  const lineA = useMemo(() => new THREE.Line(strandA, strandMaterialA), [strandA, strandMaterialA]);
+  const lineB = useMemo(() => new THREE.Line(strandB, strandMaterialB), [strandB, strandMaterialB]);
   const points = useMemo(() => {
     const a: number[] = [];
     const b: number[] = [];
@@ -523,8 +526,8 @@ function DnaHelix({ reduced, wide }: { reduced: boolean; wide: boolean }) {
   });
   return (
     <group ref={root} position={wide ? [-2.65, 0.05, 0.2] : [-1.35, 0.05, 0.2]} scale={wide ? 1 : 0.82} visible={false}>
-      <line geometry={strandA} material={strandMaterialA} />
-      <line geometry={strandB} material={strandMaterialB} />
+      <primitive object={lineA} />
+      <primitive object={lineB} />
       <lineSegments geometry={rungs} material={rungMaterial} />
       <mesh position={[0, 0, 0]}>
         <cylinderGeometry args={[0.48, 0.48, 0.045, 48]} />

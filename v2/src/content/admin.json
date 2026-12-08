@@ -92,6 +92,28 @@
       },
       "demoUrl": "",
       "githubUrl": "https://github.com/carmelle1707"
+    },
+    {
+      "slug": "jobflow",
+      "title": "JobFlow",
+      "tag": "Projet personnel · Application web full-stack",
+      "desc": "Espace personnel pour piloter sa recherche d'emploi : candidatures, entreprises, entretiens et documents au même endroit. Tableau de bord avec taux de réponse et entonnoir de progression, tableau Kanban en glisser-déposer, calendrier, import d'une offre à partir de son lien et rappels par e-mail des candidatures à relancer.",
+      "role": "Conception et développement de bout en bout : API NestJS et base PostgreSQL avec Prisma, interface React en TypeScript, connexion Google, espace d'administration, tests Jest, déploiement sur Vercel, Render et Neon.",
+      "stack": [
+        "React",
+        "TypeScript",
+        "NestJS",
+        "PostgreSQL",
+        "Prisma",
+        "Tailwind CSS",
+        "Docker"
+      ],
+      "image": {
+        "url": "https://uwq9ldvdiiyp89lx.public.blob.vercel-storage.com/projets/jobflow-capture-wvujFQDrh92Skwn7Jg2jDVFUl3Zpfs.png",
+        "pathname": "projets/jobflow-capture-wvujFQDrh92Skwn7Jg2jDVFUl3Zpfs.png"
+      },
+      "demoUrl": "https://jobflow-azure.vercel.app",
+      "githubUrl": "https://github.com/carmelle1707"
     }
   ],
   "skills": [
